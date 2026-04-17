@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f4ef;
+  color: #1b1f23;
+}
+
+.popup {
+  width: 320px;
+  padding: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.status {
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #14532d;
+  color: #fff;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.summary {
+  margin: 12px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #14532d;
+}
+
+.preview-text {
+  width: 100%;
+  min-height: 220px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  resize: vertical;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #fffdf8;
+  color: #1b1f23;
+  font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.url-preview {
+  margin: 12px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #4b5563;
+  word-break: break-all;
+}

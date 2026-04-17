@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Transcript Grabber</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <div class="brand">
+        <img src="icon.svg" alt="Caption Catcher logo" class="brand-logo">
+        <h1>Caption Catcher</h1>
+      </div>
+      <p id="status" class="status">Checking for a captured transcript...</p>
+      <div class="actions">
+        <button id="previewBtn" type="button" disabled>Load Preview</button>
+        <button id="downloadBtn" type="button" disabled>Save as Text</button>
+      </div>
+      <p id="summary" class="summary" hidden></p>
+      <textarea
+        id="previewText"
+        class="preview-text"
+        readonly
+        placeholder="Transcript preview will appear here so you can verify it before saving."
+      ></textarea>
+      <p id="urlPreview" class="url-preview"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+  </html>
